@@ -64,7 +64,7 @@ I also contribute to other people's tools: I added [Mermaid diagrams](https://gi
 
 ### The setup
 
-[My dotfiles](https://github.com/mifwar/dotfiles): tmux, yabai, Neovim (LazyVim), Ghostty, Catppuccin everywhere. Coding agents run in [T3 Code](https://t3.codes).
+[My dotfiles](https://github.com/mifwar/dotfiles): tmux, yabai, Neovim (LazyVim), Ghostty, Catppuccin everywhere.
 
 <p align="center">
   <picture>
