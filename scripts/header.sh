@@ -29,20 +29,14 @@ palette() {
 }
 
 svg() {
-  local W=880 H=248
+  local W=880 H=212
   cat <<SVG
 <svg xmlns="http://www.w3.org/2000/svg" width="$W" height="$H" viewBox="0 0 $W $H" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15">
   <style>
     .cursor { animation: blink 1.1s steps(1) infinite; }
     @keyframes blink { 50% { opacity: 0; } }
-    /* the cover slides right one character at a time to "type" the command */
-    .cover { animation: type 1.8s steps(45) 0.8s both; }
-    @keyframes type { from { transform: translateX(0); } to { transform: translateX(440px); } }
-    .output { animation: show 0.01s 2.9s both; }
-    @keyframes show { from { opacity: 0; } to { opacity: 1; } }
     @media (prefers-reduced-motion: reduce) {
-      .cursor, .output { animation: none; }
-      .cover { display: none; }
+      .cursor { animation: none; }
     }
   </style>
   <rect x="0.5" y="0.5" width="$((W - 1))" height="$((H - 1))" rx="12" fill="$base" stroke="$s0"/>
@@ -56,10 +50,7 @@ svg() {
   <text x="28" y="126" fill="$sub">software engineer <tspan fill="$ov">·</tspan> Zenius Education <tspan fill="$ov">·</tspan> Indonesia</text>
   <text x="28" y="150" fill="$ov"><tspan fill="$sub">$(with_commas "$contributions")</tspan> contributions in the last year · on GitHub since <tspan fill="$sub">$since</tspan></text>
 
-  <text x="28" y="190"><tspan fill="$blue">~</tspan><tspan fill="$mauve"> ❯ </tspan></text>
-  <text x="64" y="190" fill="$text">crew up profile lead=claude impl=codex rev=pi</text>
-  <rect class="cover" x="62" y="172" width="440" height="24" fill="$base"/>
-  <text class="output" x="28" y="216" fill="$sub"><tspan fill="$green">●</tspan> claude plans  <tspan fill="$green">●</tspan> codex builds  <tspan fill="$yellow">●</tspan> pi reviews  <tspan fill="$ov">· three agents, one tmux window</tspan><tspan class="cursor" fill="$text"> ▍</tspan></text>
+  <text x="28" y="190"><tspan fill="$blue">~</tspan><tspan fill="$mauve"> ❯ </tspan><tspan class="cursor" fill="$text">▍</tspan></text>
 </svg>
 SVG
 }
