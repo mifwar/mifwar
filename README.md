@@ -55,7 +55,6 @@ Compress video to fit 10, 25 or 50 MB. Nothing gets uploaded.
 </tr>
 </table>
 
-- [crew](https://github.com/mifwar/crew): run Claude Code, Codex and pi as a team in tmux
 - [Port Patrol](https://github.com/mifwar/port-patrol): see what's using a port, and kill it
 - [Key Bee](https://github.com/mifwar/key-bee): search all your keybindings in one place
 - [mac-clean](https://github.com/mifwar/mac-clean): macOS disk cleanup that counts APFS clones once
@@ -65,7 +64,7 @@ I also contribute to other people's tools: I added [Mermaid diagrams](https://gi
 
 ### The setup
 
-[My dotfiles](https://github.com/mifwar/dotfiles): tmux with several coding agents side by side, yabai, Neovim (LazyVim), Ghostty, Catppuccin everywhere.
+[My dotfiles](https://github.com/mifwar/dotfiles): tmux, yabai, Neovim (LazyVim), Ghostty, Catppuccin everywhere. Coding agents run in [T3 Code](https://t3.codes).
 
 <p align="center">
   <picture>
