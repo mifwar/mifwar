@@ -77,7 +77,7 @@ I also contribute to other people's tools: I added [Mermaid diagrams](https://gi
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/sigil-dark.svg">
-    <img alt="A round emblem: MIFWAR in six scripts circles a triangle of the Vim modes normal, insert and visual, with a cursor in the middle that changes shape with the mode." src="assets/sigil-light.svg" width="220">
+    <img alt="A round emblem: three small robots pass a ball around a centre circle, ringed by the name MIFWAR in six scripts." src="assets/sigil-light.svg" width="220">
   </picture>
 </p>
 
