@@ -1,39 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="260" height="260" viewBox="0 0 260 260" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
-  <!-- One loop is normal, insert, normal, visual: as in Vim, every change goes through normal. -->
-  <style>
-    .ring { transform-origin: 130px 130px; animation: spin 120s linear infinite; }
-    @keyframes spin { to { transform: rotate(360deg); } }
-    .n, .i, .v { animation: 12s ease-out infinite; }
-    .i, .v { opacity: 0; }
-    .n { animation-name: n; } .i { animation-name: i; } .v { animation-name: v; }
-    @keyframes n { 0%, 25% { opacity: 1; } 28%, 50% { opacity: 0; } 53%, 75% { opacity: 1; } 78%, 97% { opacity: 0; } 100% { opacity: 1; } }
-    @keyframes i { 0%, 25% { opacity: 0; } 28%, 50% { opacity: 1; } 53%, 100% { opacity: 0; } }
-    @keyframes v { 0%, 75% { opacity: 0; } 78%, 97% { opacity: 1; } 100% { opacity: 0; } }
-    .cursor { transform-origin: 130px 130px; animation: cursor 12s cubic-bezier(.23, 1, .32, 1) infinite; }
-    @keyframes cursor {
-      0%, 25% { transform: scaleX(1); fill: #1e66f5; }
-      28%, 50% { transform: scaleX(.2); fill: #40a02b; }
-      53%, 75% { transform: scaleX(1); fill: #1e66f5; }
-      78%, 97% { transform: scaleX(3); fill: #8839ef; }
-      100% { transform: scaleX(1); fill: #1e66f5; }
-    }
-    @media (prefers-reduced-motion: reduce) { .ring, .n, .i, .v, .cursor { animation: none; } }
-  </style>
-  <defs><path id="names" d="M130 27.5a102.5 102.5 0 1 1 -.01 0"/></defs>
-  <g class="ring">
-    <g stroke="#bcc0cc" stroke-width="1.2"><path d="M130 6v7" transform="rotate(0 130 130)"/> <path d="M130 6v4" transform="rotate(5 130 130)"/> <path d="M130 6v4" transform="rotate(10 130 130)"/> <path d="M130 6v4" transform="rotate(15 130 130)"/> <path d="M130 6v4" transform="rotate(20 130 130)"/> <path d="M130 6v4" transform="rotate(25 130 130)"/> <path d="M130 6v7" transform="rotate(30 130 130)"/> <path d="M130 6v4" transform="rotate(35 130 130)"/> <path d="M130 6v4" transform="rotate(40 130 130)"/> <path d="M130 6v4" transform="rotate(45 130 130)"/> <path d="M130 6v4" transform="rotate(50 130 130)"/> <path d="M130 6v4" transform="rotate(55 130 130)"/> <path d="M130 6v7" transform="rotate(60 130 130)"/> <path d="M130 6v4" transform="rotate(65 130 130)"/> <path d="M130 6v4" transform="rotate(70 130 130)"/> <path d="M130 6v4" transform="rotate(75 130 130)"/> <path d="M130 6v4" transform="rotate(80 130 130)"/> <path d="M130 6v4" transform="rotate(85 130 130)"/> <path d="M130 6v7" transform="rotate(90 130 130)"/> <path d="M130 6v4" transform="rotate(95 130 130)"/> <path d="M130 6v4" transform="rotate(100 130 130)"/> <path d="M130 6v4" transform="rotate(105 130 130)"/> <path d="M130 6v4" transform="rotate(110 130 130)"/> <path d="M130 6v4" transform="rotate(115 130 130)"/> <path d="M130 6v7" transform="rotate(120 130 130)"/> <path d="M130 6v4" transform="rotate(125 130 130)"/> <path d="M130 6v4" transform="rotate(130 130 130)"/> <path d="M130 6v4" transform="rotate(135 130 130)"/> <path d="M130 6v4" transform="rotate(140 130 130)"/> <path d="M130 6v4" transform="rotate(145 130 130)"/> <path d="M130 6v7" transform="rotate(150 130 130)"/> <path d="M130 6v4" transform="rotate(155 130 130)"/> <path d="M130 6v4" transform="rotate(160 130 130)"/> <path d="M130 6v4" transform="rotate(165 130 130)"/> <path d="M130 6v4" transform="rotate(170 130 130)"/> <path d="M130 6v4" transform="rotate(175 130 130)"/> <path d="M130 6v7" transform="rotate(180 130 130)"/> <path d="M130 6v4" transform="rotate(185 130 130)"/> <path d="M130 6v4" transform="rotate(190 130 130)"/> <path d="M130 6v4" transform="rotate(195 130 130)"/> <path d="M130 6v4" transform="rotate(200 130 130)"/> <path d="M130 6v4" transform="rotate(205 130 130)"/> <path d="M130 6v7" transform="rotate(210 130 130)"/> <path d="M130 6v4" transform="rotate(215 130 130)"/> <path d="M130 6v4" transform="rotate(220 130 130)"/> <path d="M130 6v4" transform="rotate(225 130 130)"/> <path d="M130 6v4" transform="rotate(230 130 130)"/> <path d="M130 6v4" transform="rotate(235 130 130)"/> <path d="M130 6v7" transform="rotate(240 130 130)"/> <path d="M130 6v4" transform="rotate(245 130 130)"/> <path d="M130 6v4" transform="rotate(250 130 130)"/> <path d="M130 6v4" transform="rotate(255 130 130)"/> <path d="M130 6v4" transform="rotate(260 130 130)"/> <path d="M130 6v4" transform="rotate(265 130 130)"/> <path d="M130 6v7" transform="rotate(270 130 130)"/> <path d="M130 6v4" transform="rotate(275 130 130)"/> <path d="M130 6v4" transform="rotate(280 130 130)"/> <path d="M130 6v4" transform="rotate(285 130 130)"/> <path d="M130 6v4" transform="rotate(290 130 130)"/> <path d="M130 6v4" transform="rotate(295 130 130)"/> <path d="M130 6v7" transform="rotate(300 130 130)"/> <path d="M130 6v4" transform="rotate(305 130 130)"/> <path d="M130 6v4" transform="rotate(310 130 130)"/> <path d="M130 6v4" transform="rotate(315 130 130)"/> <path d="M130 6v4" transform="rotate(320 130 130)"/> <path d="M130 6v4" transform="rotate(325 130 130)"/> <path d="M130 6v7" transform="rotate(330 130 130)"/> <path d="M130 6v4" transform="rotate(335 130 130)"/> <path d="M130 6v4" transform="rotate(340 130 130)"/> <path d="M130 6v4" transform="rotate(345 130 130)"/> <path d="M130 6v4" transform="rotate(350 130 130)"/> <path d="M130 6v4" transform="rotate(355 130 130)"/></g>
-    <text font-size="14" fill="#6c6f85"><textPath href="#names" textLength="638" lengthAdjust="spacing">MIFWAR · МИФВАР · ミフワル · 미프와르 · ΜΙΦΟΥΑΡ · მიფვარ ·&#160;</textPath></text>
-  </g>
-  <g fill="none" stroke="#bcc0cc" stroke-width="1.5">
-    <circle cx="130" cy="130" r="117"/><circle cx="130" cy="130" r="94"/>
-    <path d="M130 188L80 101M130 188L180 101"/><path d="M80 101H180" stroke-dasharray="2 5"/>
-  </g>
-  <g fill="#bcc0cc"><circle cx="130" cy="188" r="4.5"/><circle cx="80" cy="101" r="4.5"/><circle cx="180" cy="101" r="4.5"/></g>
-  <g font-size="11" font-weight="600" text-anchor="middle">
-    <g fill="#6c6f85"><text x="130" y="208">NORMAL</text><text x="80" y="88">INSERT</text><text x="180" y="88">VISUAL</text></g>
-    <g class="n" fill="#1e66f5"><circle cx="130" cy="188" r="5.5"/><text x="130" y="208">NORMAL</text></g>
-    <g class="i" fill="#40a02b" stroke="none"><path d="M130 188L80 101" stroke="#40a02b" stroke-width="2"/><circle cx="80" cy="101" r="5.5"/><text x="80" y="88">INSERT</text></g>
-    <g class="v" fill="#8839ef" stroke="none"><path d="M130 188L180 101" stroke="#8839ef" stroke-width="2"/><circle cx="180" cy="101" r="5.5"/><text x="180" y="88">VISUAL</text></g>
-  </g>
-  <rect class="cursor" x="124" y="118" width="12" height="24" fill="#1e66f5"/>
+<style>.ring{transform-origin:130px 130px;animation:spin 120s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ball{animation:ball 7.5s cubic-bezier(.15,.7,.3,1) infinite}
+@keyframes ball{0%,8%{transform:translate(130px,97px)}28%,41%{transform:translate(159.4px,147.3px)}61%,74%{transform:translate(100.6px,147.3px)}94%,100%{transform:translate(130px,97px)}}
+.k0{animation:k0 7.5s ease-out infinite}
+@keyframes k0{0%,2%{transform:none}7%{transform:translateY(4px)}9%{transform:translateY(-5px)}15%,100%{transform:none}}
+.k1{animation:k1 7.5s ease-out infinite}
+@keyframes k1{0%,35%{transform:none}40%{transform:translateY(4px)}42%{transform:translateY(-5px)}48%,100%{transform:none}}
+.k2{animation:k2 7.5s ease-out infinite}
+@keyframes k2{0%,68%{transform:none}73%{transform:translateY(4px)}75%{transform:translateY(-5px)}81%,100%{transform:none}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs>
+<path id="names" d="M130 25.5a104.5 104.5 0 1 1 -.01 0"/></defs>
+<g class="ring"><text font-size="13" fill="#6c6f85"><textPath href="#names" textLength="650" lengthAdjust="spacing">MIFWAR · МИФВАР · ミフワル · 미프와르 · ΜΙΦΟΥΑΡ · მიფვარ ·&#160;</textPath></text>
+</g>
+<g fill="none" stroke="#bcc0cc" stroke-width="1.5">
+<circle cx="130" cy="130" r="120"/>
+<circle cx="130" cy="130" r="97"/>
+</g>
+<g fill="none" stroke="#bcc0cc" stroke-width="2">
+<path d="M33 130H227"/>
+<circle cx="130" cy="130" r="33"/>
+</g>
+<circle class="ball" r="6.5" fill="#fe640b" transform="translate(130 97)"/>
+<g transform="translate(130 72) rotate(180) scale(1.15)">
+<g class="k0">
+<path d="M-9 -9V-15M9 -9V-15" stroke="#8839ef" stroke-width="5" stroke-linecap="round"/>
+<rect x="-19" y="-8" width="38" height="16" rx="8" fill="#8839ef"/>
+<circle r="9" fill="#ffffff" stroke="#8839ef" stroke-width="4"/>
+</g>
+</g>
+<g transform="translate(181 160) rotate(300) scale(1.15)">
+<g class="k1">
+<path d="M-9 -9V-15M9 -9V-15" stroke="#1e66f5" stroke-width="5" stroke-linecap="round"/>
+<rect x="-19" y="-8" width="38" height="16" rx="8" fill="#1e66f5"/>
+<circle r="9" fill="#ffffff" stroke="#1e66f5" stroke-width="4"/>
+</g>
+</g>
+<g transform="translate(79 160) rotate(60) scale(1.15)">
+<g class="k2">
+<path d="M-9 -9V-15M9 -9V-15" stroke="#df8e1d" stroke-width="5" stroke-linecap="round"/>
+<rect x="-19" y="-8" width="38" height="16" rx="8" fill="#df8e1d"/>
+<circle r="9" fill="#ffffff" stroke="#df8e1d" stroke-width="4"/>
+</g>
+</g>
 </svg>
