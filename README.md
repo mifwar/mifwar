@@ -5,8 +5,6 @@
 </picture>
 </a>
 
-<kbd>mifwar</kbd>&nbsp; <a href="#tools">1:tools</a>&nbsp; <a href="#the-setup">2:setup</a>&nbsp; · &nbsp;<a href="https://mifwar.com">mifwar.com</a>
-
 I'm Miftahul. I write frontend code at [Zenius Education](https://www.zenius.net), mostly Next.js.
 
 Open to freelance web work → [hi@mifwar.com](mailto:hi@mifwar.com). Two sites I've built:
@@ -37,18 +35,28 @@ I got here through robotics: three years on the EROS team at PENS, where I wrote
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="45%">
 <a href="https://md.mifwar.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/md-dark.jpg"><img alt="Live Markdown: source on the left, rendered preview on the right" src="assets/md-light.jpg" width="100%"></picture></a>
+</td>
+<td>
 <b><a href="https://md.mifwar.com">Live Markdown</a></b> · browser<br>
 Markdown and Org with a live preview. Exports HTML, DOCX and PDF.
 </td>
-<td width="33%" valign="top">
-<a href="https://uqur.mifwar.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/uqur-dark.jpg"><img alt="Uqur: a canvas with measure, guide, edge and annotation tools" src="assets/uqur-light.jpg" width="100%"></picture></a>
+</tr>
+<tr>
+<td width="45%">
+<a href="https://uqur.mifwar.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/uqur-dark.jpg"><img alt="Uqur: guides, gaps and a height measured in pixels on a screenshot of an upload form" src="assets/uqur-light.jpg" width="100%"></picture></a>
+</td>
+<td>
 <b><a href="https://uqur.mifwar.com">Uqur</a></b> · browser<br>
 Measure and annotate UI screenshots without opening Figma.
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="45%">
 <a href="https://squeeze.mifwar.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/squeeze-dark.jpg"><img alt="Squeeze: a 16.48 MB video compressed to 4.90 MB, with a before and after comparison" src="assets/squeeze-light.jpg" width="100%"></picture></a>
+</td>
+<td>
 <b><a href="https://squeeze.mifwar.com">Squeeze</a></b> · browser<br>
 Compress video to fit 10, 25 or 50 MB. Nothing gets uploaded.
 </td>
